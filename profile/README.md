@@ -1,19 +1,13 @@
-[**Papers**](https://github.com/felixfei-research/Research#readme) · [Mathematics](https://github.com/felixfei-research/Research/blob/main/mathematics/README.md) · [Physics](https://github.com/felixfei-research/Research/blob/main/physics/README.md) · [Chemistry](https://github.com/felixfei-research/Research/blob/main/chemistry/README.md)
+## [Research](https://github.com/felixfei-research/Research#readme)
 
-## Disproof of the one-sided Molchan–Khokhlov conjecture
+We study random processes, spectral geometry and interacting particle systems. Our research combines analytical methods with formal verification of selected results in Lean.
 
-For integrated fractional Brownian motion, the [one-sided persistence exponent](https://github.com/felixfei-research/Research/blob/main/mathematics/probability/integrated-fbm-strict-persistence/README.md) is strictly larger at $H$ than at $1-H$ for every $0<H<1/2$. This disproves the conjectured formula $H(1-H)$.
+**[Mathematics](https://github.com/felixfei-research/Research/blob/main/mathematics/README.md)** &nbsp; Probability, analysis, geometry, partial differential equations, combinatorics and numerical analysis.
 
-[Paper (PDF)](https://github.com/felixfei-research/Research/blob/main/mathematics/probability/integrated-fbm-strict-persistence/integrated-fbm-strict-persistence.pdf)
+**[Physics](https://github.com/felixfei-research/Research/blob/main/physics/README.md)** &nbsp; Quantum many-body theory, statistical mechanics, transport and quantum information.
 
-## Many-body theory and statistical mechanics
-
-**[Continuous lifting of fermionic densities](https://github.com/felixfei-research/Research/blob/main/mathematics/analysis/lieb-density-openness/README.md)** resolves the many-fermion case of Lieb’s 1983 openness problem.
-
-**[Charge activation at filling one](https://github.com/felixfei-research/Research/blob/main/physics/mathematical-physics/spinful-filling-one-coulomb-charge-gap/README.md)** has a uniform positive lower bound in the spinful Coulomb lowest Landau level at zero Zeeman energy on square tori.
-
-**[Planar XY correlations](https://github.com/felixfei-research/Research/blob/main/physics/statistical-mechanics/marginal-xy-algebraic-decay/README.md)** obey an algebraic upper bound at every positive temperature under a ferromagnetic inverse-fourth interaction envelope.
+**[Chemistry](https://github.com/felixfei-research/Research/blob/main/chemistry/README.md)** &nbsp; Electronic structure, molecular energetics and variational methods in quantum chemistry.
 
 ---
 
-[Catalog](https://github.com/felixfei-research/Research/blob/main/catalog/index.md) · [Lean proofs](https://github.com/felixfei-research/Research/blob/main/catalog/formalization.md) · [alphaXiv](https://www.alphaxiv.org/@felix-dongting-fei)
+[Paper catalog](https://github.com/felixfei-research/Research/blob/main/catalog/index.md) · [Lean proofs](https://github.com/felixfei-research/Research/blob/main/catalog/formalization.md) · [alphaXiv](https://www.alphaxiv.org/@felix-dongting-fei)
