@@ -4,9 +4,7 @@
 
 For integrated fractional Brownian motion, the [one-sided persistence exponent](https://github.com/felixfei-research/Research/blob/main/mathematics/probability/integrated-fbm-strict-persistence/README.md) is strictly larger at $H$ than at $1-H$ for every $0<H<1/2$. This disproves the conjectured formula $H(1-H)$.
 
-[![Lamperti covariance at H = 3/4 minus that at H = 1/4. The difference is strictly positive away from zero lag.](https://raw.githubusercontent.com/felixfei-research/Research/main/mathematics/probability/integrated-fbm-strict-persistence/covariance.svg)](https://github.com/felixfei-research/Research/blob/main/mathematics/probability/integrated-fbm-strict-persistence/integrated-fbm-strict-persistence.pdf)
-
-*Normalized Lamperti covariance difference* $r_{3/4}(\tau)-r_{1/4}(\tau)$ *as a function of lag. Appendix A.*
+[Paper (PDF)](https://github.com/felixfei-research/Research/blob/main/mathematics/probability/integrated-fbm-strict-persistence/integrated-fbm-strict-persistence.pdf)
 
 ## Many-body theory and statistical mechanics
 
