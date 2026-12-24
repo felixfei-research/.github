@@ -1,12 +1,12 @@
-[**Research**](https://github.com/felixfei-research/Research#readme) &nbsp; [Mathematics](https://github.com/felixfei-research/Research/blob/main/mathematics/README.md) · [Physics](https://github.com/felixfei-research/Research/blob/main/physics/README.md) · [Chemistry](https://github.com/felixfei-research/Research/blob/main/chemistry/README.md)
+[**Papers**](https://github.com/felixfei-research/Research#readme) · [Mathematics](https://github.com/felixfei-research/Research/blob/main/mathematics/README.md) · [Physics](https://github.com/felixfei-research/Research/blob/main/physics/README.md) · [Chemistry](https://github.com/felixfei-research/Research/blob/main/chemistry/README.md)
 
 ## Disproof of the one-sided Molchan–Khokhlov conjecture
 
 For integrated fractional Brownian motion, the [one-sided persistence exponent](https://github.com/felixfei-research/Research/blob/main/mathematics/probability/integrated-fbm-strict-persistence/README.md) is strictly larger at $H$ than at $1-H$ for every $0<H<1/2$. This disproves the conjectured formula $H(1-H)$.
 
-[![Lamperti covariance at H = 3/4 minus that at H = 1/4. The difference is strictly positive away from zero lag.](https://raw.githubusercontent.com/felixfei-research/Research/main/mathematics/probability/integrated-fbm-strict-persistence/lamperti-covariance.svg)](https://github.com/felixfei-research/Research/blob/main/mathematics/probability/integrated-fbm-strict-persistence/integrated-fbm-strict-persistence.pdf)
+[![Lamperti covariance at H = 3/4 minus that at H = 1/4. The difference is strictly positive away from zero lag.](https://raw.githubusercontent.com/felixfei-research/Research/main/mathematics/probability/integrated-fbm-strict-persistence/covariance.svg)](https://github.com/felixfei-research/Research/blob/main/mathematics/probability/integrated-fbm-strict-persistence/integrated-fbm-strict-persistence.pdf)
 
-*Lamperti covariance difference for the complementary pair ¼ and ¾, from Appendix A.*
+*Normalized Lamperti covariance difference* $r_{3/4}(\tau)-r_{1/4}(\tau)$ *as a function of lag. Appendix A.*
 
 ## Many-body theory and statistical mechanics
 
@@ -18,4 +18,4 @@ For integrated fractional Brownian motion, the [one-sided persistence exponent](
 
 ---
 
-[Research catalog](https://github.com/felixfei-research/Research/blob/main/catalog/index.md) · [Lean proofs](https://github.com/felixfei-research/Research/blob/main/catalog/formalization.md) · [Preprints on alphaXiv](https://www.alphaxiv.org/@felix-dongting-fei)
+[Catalog](https://github.com/felixfei-research/Research/blob/main/catalog/index.md) · [Lean proofs](https://github.com/felixfei-research/Research/blob/main/catalog/formalization.md) · [alphaXiv](https://www.alphaxiv.org/@felix-dongting-fei)
