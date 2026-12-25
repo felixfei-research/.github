@@ -1,10 +1,10 @@
 ## [Research](https://github.com/felixfei-research/Research#readme)
 
-We study random processes, spectral geometry and interacting particle systems. Our research combines analytical methods with formal verification of selected results in Lean.
+We study random processes, spectral geometry and interacting particle systems. We [disprove the one-sided Molchan–Khokhlov conjecture](https://github.com/felixfei-research/Research/tree/main/mathematics/probability/integrated-fbm-strict-persistence) for integrated fractional Brownian motion and [prove the linear pseudogap](https://github.com/felixfei-research/Research/tree/main/physics/statistical-mechanics/sk-pankov-sharp-zero-temp-endpoint-order-linear-pseudogap) in the pure zero-field Sherrington–Kirkpatrick model at zero temperature.
 
-**[Mathematics](https://github.com/felixfei-research/Research/blob/main/mathematics/README.md)** &nbsp; Probability, analysis, geometry, partial differential equations, combinatorics and numerical analysis.
+**[Mathematics](https://github.com/felixfei-research/Research/blob/main/mathematics/README.md)** &nbsp; Persistence exponents, exact Hausdorff measures and extremal eigenvalues.
 
-**[Physics](https://github.com/felixfei-research/Research/blob/main/physics/README.md)** &nbsp; Quantum many-body theory, statistical mechanics, transport and quantum information.
+**[Physics](https://github.com/felixfei-research/Research/blob/main/physics/README.md)** &nbsp; Spin glasses, critical interactions, transport and quantum many-body stability.
 
 **[Chemistry](https://github.com/felixfei-research/Research/blob/main/chemistry/README.md)** &nbsp; Electronic structure, molecular energetics and variational methods in quantum chemistry.
 
